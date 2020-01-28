@@ -1,7 +1,7 @@
 .App {
   text-align: center;
 }
-
+$darkBlue:      #172B53;
 .App-logo {
   height: 40vmin;
   pointer-events: none;
@@ -14,7 +14,7 @@
 }
 
 .App-header {
-  background-color: #282c34;
+  background-color: $darkBlue;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
